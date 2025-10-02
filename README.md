@@ -34,7 +34,7 @@
 
 3️⃣珠峰发现宝物：
 
-![](https://github.com/nanjin1/Exploration-and-treasure-hunting-robot/blob/main/GIF/QQB.gif)
+![](https://github.com/nanjin1/Exploration-and-treasure-hunting-robot/blob/main/GIF/BW.gif)
 
 4️⃣：自平衡过桥
 
