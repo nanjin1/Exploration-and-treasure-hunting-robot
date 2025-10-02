@@ -1,5 +1,4 @@
-**<font style="color:rgb(38, 38, 38);"></font>****<font style="color:rgb(38, 38, 38);">2024 年中国机器人大赛暨 Robocup 中国赛</font>**
-
+# 2024 年中国机器人大赛暨 Robocup 中国赛-游中国寻宝
 🏅东南赛一等奖、国赛三等奖、国家级大创优秀结题
 
 ![](https://cdn.nlark.com/yuque/0/2025/jpeg/50405538/1759400744673-52f18984-843a-4e39-ac65-912336f0b2c3.jpeg)
