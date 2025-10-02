@@ -1,0 +1,12 @@
+travel_chinacup\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/list.c
+travel_chinacup\list.o: E:\newappset\ARM\ARMCompiler_506\Bin\..\include\stdlib.h
+travel_chinacup\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+travel_chinacup\list.o: E:\newappset\ARM\ARMCompiler_506\Bin\..\include\stddef.h
+travel_chinacup\list.o: E:\newappset\ARM\ARMCompiler_506\Bin\..\include\stdint.h
+travel_chinacup\list.o: ../Core/Inc/FreeRTOSConfig.h
+travel_chinacup\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+travel_chinacup\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+travel_chinacup\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+travel_chinacup\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM7/r0p1/portmacro.h
+travel_chinacup\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+travel_chinacup\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
