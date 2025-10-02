@@ -34,7 +34,7 @@
 
 3️⃣珠峰发现宝物：
 
-![](https://cdn.nlark.com/yuque/0/2025/gif/50405538/1759401907882-45873bb7-861d-48f1-9d9d-ed336b7ae100.gif)
+![](https://github.com/nanjin1/Exploration-and-treasure-hunting-robot/blob/main/GIF/QQB.gif)
 
 4️⃣：自平衡过桥
 
